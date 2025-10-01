@@ -1,0 +1,38 @@
+{
+  "full_name": "Общество с ограниченной ответственностью «Дентополис»",
+  "short_name": "Дентополис",
+  "UNP": "190890962",
+  "OKPO": "377424695000",
+  "license": "М-8359 МЗ РБ от 27.12.2019 г.",
+  "address": {
+    "full": "220125, г. Минск, ул. Уручская, д. 7, пом. 2Н",
+    "city": "Минск",
+    "street": "ул. Уручская, д. 7, пом. 2Н",
+    "postal_code": "220125"
+  },
+  "contacts": {
+    "phones": ["+375 (17) 123-45-67", "+375 (29) 987-65-43"],
+    "emails": ["info@dentopolis.by", "reception@dentopolis.by"],
+    "website": "https://dentopolis.by"
+  },
+  "director": "Зинович Александр Васильевич",
+  "years_in_business": 15,
+  "verified_sources": [
+    "https://dentopolis.by",
+    "https://ydoc.by/minsk/lpu/413-stomatologiya-dentopolis/",
+    "Министерство здравоохранения Республики Беларусь"
+  ],
+  "bank_details": {
+    "account": "BY14ALFA30122759610010270000",
+    "bank_name": "ЗАО «Альфа-Банк»",
+    "bic": "ALFABY2X",
+    "bank_address": "г. Минск, ул. Сурганова, 43-47"
+  },
+  "specializations": [
+    "Стоматология-терапия",
+    "Стоматология-хирургия", 
+    "Имплантология",
+    "Ортопедия",
+    "Ортодонтия"
+  ]
+}
